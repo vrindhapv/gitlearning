@@ -22,3 +22,7 @@ configuration
  command for listing all untracked files:
 
  >git status
+
+ command for listing all branch
+
+ >git branch
